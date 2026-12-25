@@ -26,7 +26,7 @@ I'm an aspiring Web Developer passionate about building modern, responsive, and 
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/shishir064
-- Portfolio: https://shishirc.netlify.app
+- Portfolio: https://shishir1.com.np/
 - Email: shishirchaudhary831@gmail.com
 
 ---
